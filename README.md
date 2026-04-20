@@ -139,28 +139,9 @@ Table: `produks`
 | created_at  | timestamp |
 | updated_at  | timestamp |
 
----
 
-## 📸 Screenshot (Optional)
-
-Tambahkan screenshot tampilan aplikasi di sini
-
----
-
-## 📌 Notes
-
-* Menggunakan **1 Model & 1 Controller**
-* Cocok untuk pembelajaran dasar Laravel CRUD
-
----
 
 ## 👨‍💻 Author
 
-Nama: (Isi Nama Kamu)
+Nama: (Dianingtyas Fazira)
 Project: Tugas / Pembelajaran Laravel
-
----
-
-## 📜 License
-
-Project ini menggunakan lisensi MIT (bebas digunakan untuk belajar)
